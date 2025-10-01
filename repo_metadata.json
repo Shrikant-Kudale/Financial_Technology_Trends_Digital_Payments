@@ -1,0 +1,195 @@
+{
+  "repository": "Financial-Technology-Trends-Digital-Payments",
+  "start_date": "2025-10-01",
+  "end_date": "2025-10-31",
+  "date_meaning": "curriculum schedule, not commit history",
+  "total_days": 31,
+  "days": [
+    {
+      "day": 1,
+      "date": "2025-10-01",
+      "folder": "Day-01",
+      "topic": "Evolution of FinTech (FinTech 1.0 to 4.0) & Digital Banking Unbundling"
+    },
+    {
+      "day": 2,
+      "date": "2025-10-02",
+      "folder": "Day-02",
+      "topic": "Payment Rails — Clearing vs. Settlement, RTGS, NEFT, IMPS & ACH"
+    },
+    {
+      "day": 3,
+      "date": "2025-10-03",
+      "folder": "Day-03",
+      "topic": "Unified Payments Interface (UPI) Architecture, VPA & Two-Factor Auth Flow"
+    },
+    {
+      "day": 4,
+      "date": "2025-10-04",
+      "folder": "Day-04",
+      "topic": "Card Networks (4-Party Model), Interchange Fees & Tokenization (secrets)"
+    },
+    {
+      "day": 5,
+      "date": "2025-10-05",
+      "folder": "Day-05",
+      "topic": "ISO 20022 Financial Messaging Standard & XML Payload Parsing (xml.etree)"
+    },
+    {
+      "day": 6,
+      "date": "2025-10-06",
+      "folder": "Day-06",
+      "topic": "Precision Financial Arithmetic in Python (decimal.Decimal vs. Float Pitfalls)"
+    },
+    {
+      "day": 7,
+      "date": "2025-10-07",
+      "folder": "Day-07",
+      "topic": "Double-Entry Bookkeeping & Immutable Ledger Data Modeling (uuid)"
+    },
+    {
+      "day": 8,
+      "date": "2025-10-08",
+      "folder": "Day-08",
+      "topic": "Open Banking, Account Aggregators & PSD2 Consent APIs"
+    },
+    {
+      "day": 9,
+      "date": "2025-10-09",
+      "folder": "Day-09",
+      "topic": "Cryptographic Hash Functions (hashlib SHA-256) & Tamper-Evident Audit Logs"
+    },
+    {
+      "day": 10,
+      "date": "2025-10-10",
+      "folder": "Day-10",
+      "topic": "Merkle Trees — Building & Verifying Transaction Inclusion Proofs"
+    },
+    {
+      "day": 11,
+      "date": "2025-10-11",
+      "folder": "Day-11",
+      "topic": "Blockchain Fundamentals — Blocks, Nonces, Proof-of-Work & Proof-of-Stake"
+    },
+    {
+      "day": 12,
+      "date": "2025-10-12",
+      "folder": "Day-12",
+      "topic": "Smart Contracts, Gas Fees & Automated Market Makers (x * y = k)"
+    },
+    {
+      "day": 13,
+      "date": "2025-10-13",
+      "folder": "Day-13",
+      "topic": "Central Bank Digital Currencies (CBDC) — Retail vs. Wholesale Architectures"
+    },
+    {
+      "day": 14,
+      "date": "2025-10-14",
+      "folder": "Day-14",
+      "topic": "Cross-Border Remittances, SWIFT gpi & Stablecoin Settlement Rails"
+    },
+    {
+      "day": 15,
+      "date": "2025-10-15",
+      "folder": "Day-15",
+      "topic": "Digital Lending, P2P Platforms & Buy-Now-Pay-Later (BNPL) Economics"
+    },
+    {
+      "day": 16,
+      "date": "2025-10-16",
+      "folder": "Day-16",
+      "topic": "Alternative Credit Scoring — Cash-Flow Underwriting & Scorecard Points"
+    },
+    {
+      "day": 17,
+      "date": "2025-10-17",
+      "folder": "Day-17",
+      "topic": "Robo-Advisory — Risk Profiling & Automated Portfolio Rebalancing"
+    },
+    {
+      "day": 18,
+      "date": "2025-10-18",
+      "folder": "Day-18",
+      "topic": "Algorithmic Trading Basics — Order Books, Bid-Ask Spread & VWAP/TWAP"
+    },
+    {
+      "day": 19,
+      "date": "2025-10-19",
+      "folder": "Day-19",
+      "topic": "Moving Average Crossover & Momentum Signal Backtesting Basics"
+    },
+    {
+      "day": 20,
+      "date": "2025-10-20",
+      "folder": "Day-20",
+      "topic": "InsurTech — Telematics, Parametric Insurance & Actuarial Risk Pooling"
+    },
+    {
+      "day": 21,
+      "date": "2025-10-21",
+      "folder": "Day-21",
+      "topic": "WealthTech — Fractional Investing, Micro-Savings & Goal-Based SIP Calculators"
+    },
+    {
+      "day": 22,
+      "date": "2025-10-22",
+      "folder": "Day-22",
+      "topic": "RegTech & SupTech — Automated Compliance Monitoring & Regulatory Sandboxes"
+    },
+    {
+      "day": 23,
+      "date": "2025-10-23",
+      "folder": "Day-23",
+      "topic": "Digital Identity, e-KYC & Biometric Verification Workflows"
+    },
+    {
+      "day": 24,
+      "date": "2025-10-24",
+      "folder": "Day-24",
+      "topic": "Anti-Money Laundering (AML) — Structuring/Smurfing Rule Detection"
+    },
+    {
+      "day": 25,
+      "date": "2025-10-25",
+      "folder": "Day-25",
+      "topic": "Real-Time Payment Fraud Detection — Velocity Checks & Geo-Anomaly Rules"
+    },
+    {
+      "day": 26,
+      "date": "2025-10-26",
+      "folder": "Day-26",
+      "topic": "API Security in FinTech — HMAC Request Signing & Webhook Verification (hmac)"
+    },
+    {
+      "day": 27,
+      "date": "2025-10-27",
+      "folder": "Day-27",
+      "topic": "Cloud-Native Core Banking & Event-Driven Payment Microservices"
+    },
+    {
+      "day": 28,
+      "date": "2025-10-28",
+      "folder": "Day-28",
+      "topic": "Green FinTech — ESG Scoring & Carbon Footprint Transaction Calculators"
+    },
+    {
+      "day": 29,
+      "date": "2025-10-29",
+      "folder": "Day-29",
+      "topic": "Embedded Finance & Banking-as-a-Service (BaaS) Platforms"
+    },
+    {
+      "day": 30,
+      "date": "2025-10-30",
+      "folder": "Day-30",
+      "topic": "FinTech Unit Economics — Take Rate, CAC, LTV & Churn Metrics"
+    },
+    {
+      "day": 31,
+      "date": "2025-10-31",
+      "folder": "Day-31",
+      "topic": "Capstone — Mini UPI Payment Gateway with Merkle Ledger & AML Fraud Filter"
+    }
+  ]
+}
