@@ -1,0 +1,12 @@
+{
+  "day": 2,
+  "date": "2025-10-02",
+  "topic": "Payment Rails — Clearing vs. Settlement, RTGS, NEFT, IMPS & ACH",
+  "commit_messages": [
+    "Day 02: add demo for Payment Rails — Clearing vs. Settlement, RTGS, NEFT, IMPS & ACH",
+    "Day 02: add concept notes",
+    "Day 02: document formulas and library usage",
+    "Day 02: add practice exercises",
+    "Day 02: add topic metadata"
+  ]
+}
