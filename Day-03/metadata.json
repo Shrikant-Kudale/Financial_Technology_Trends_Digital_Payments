@@ -1,0 +1,12 @@
+{
+  "day": 3,
+  "date": "2025-10-03",
+  "topic": "Unified Payments Interface (UPI) Architecture, VPA & Two-Factor Auth Flow",
+  "commit_messages": [
+    "Day 03: add demo for Unified Payments Interface (UPI) Architecture, VPA & Two-Factor Auth Flow",
+    "Day 03: add concept notes",
+    "Day 03: document formulas and library usage",
+    "Day 03: add practice exercises",
+    "Day 03: add topic metadata"
+  ]
+}
