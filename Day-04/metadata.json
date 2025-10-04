@@ -1,0 +1,12 @@
+{
+  "day": 4,
+  "date": "2025-10-04",
+  "topic": "Card Networks (4-Party Model), Interchange Fees & Tokenization (secrets)",
+  "commit_messages": [
+    "Day 04: add demo for Card Networks (4-Party Model), Interchange Fees & Tokenization (secrets)",
+    "Day 04: add concept notes",
+    "Day 04: document formulas and library usage",
+    "Day 04: add practice exercises",
+    "Day 04: add topic metadata"
+  ]
+}
