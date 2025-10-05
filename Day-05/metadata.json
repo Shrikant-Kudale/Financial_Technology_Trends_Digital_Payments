@@ -1,0 +1,12 @@
+{
+  "day": 5,
+  "date": "2025-10-05",
+  "topic": "ISO 20022 Financial Messaging Standard & XML Payload Parsing (xml.etree)",
+  "commit_messages": [
+    "Day 05: add demo for ISO 20022 Financial Messaging Standard & XML Payload Parsing (xml.etree)",
+    "Day 05: add concept notes",
+    "Day 05: document formulas and library usage",
+    "Day 05: add practice exercises",
+    "Day 05: add topic metadata"
+  ]
+}
