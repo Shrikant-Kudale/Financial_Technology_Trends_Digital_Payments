@@ -1,0 +1,12 @@
+{
+  "day": 6,
+  "date": "2025-10-06",
+  "topic": "Precision Financial Arithmetic in Python (decimal.Decimal vs. Float Pitfalls)",
+  "commit_messages": [
+    "Day 06: add demo for Precision Financial Arithmetic in Python (decimal.Decimal vs. Float Pitfalls)",
+    "Day 06: add concept notes",
+    "Day 06: document formulas and library usage",
+    "Day 06: add practice exercises",
+    "Day 06: add topic metadata"
+  ]
+}
