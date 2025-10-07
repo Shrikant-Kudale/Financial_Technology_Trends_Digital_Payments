@@ -1,0 +1,12 @@
+{
+  "day": 7,
+  "date": "2025-10-07",
+  "topic": "Double-Entry Bookkeeping & Immutable Ledger Data Modeling (uuid)",
+  "commit_messages": [
+    "Day 07: add demo for Double-Entry Bookkeeping & Immutable Ledger Data Modeling (uuid)",
+    "Day 07: add concept notes",
+    "Day 07: document formulas and library usage",
+    "Day 07: add practice exercises",
+    "Day 07: add topic metadata"
+  ]
+}
