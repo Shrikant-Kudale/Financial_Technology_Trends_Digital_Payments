@@ -1,0 +1,12 @@
+{
+  "day": 8,
+  "date": "2025-10-08",
+  "topic": "Open Banking, Account Aggregators & PSD2 Consent APIs",
+  "commit_messages": [
+    "Day 08: add demo for Open Banking, Account Aggregators & PSD2 Consent APIs",
+    "Day 08: add concept notes",
+    "Day 08: document formulas and library usage",
+    "Day 08: add practice exercises",
+    "Day 08: add topic metadata"
+  ]
+}
