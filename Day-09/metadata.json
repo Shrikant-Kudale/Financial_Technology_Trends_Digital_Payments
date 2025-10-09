@@ -1,0 +1,12 @@
+{
+  "day": 9,
+  "date": "2025-10-09",
+  "topic": "Cryptographic Hash Functions (hashlib SHA-256) & Tamper-Evident Audit Logs",
+  "commit_messages": [
+    "Day 09: add demo for Cryptographic Hash Functions (hashlib SHA-256) & Tamper-Evident Audit Logs",
+    "Day 09: add concept notes",
+    "Day 09: document formulas and library usage",
+    "Day 09: add practice exercises",
+    "Day 09: add topic metadata"
+  ]
+}
