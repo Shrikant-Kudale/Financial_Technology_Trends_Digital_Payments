@@ -1,0 +1,12 @@
+{
+  "day": 10,
+  "date": "2025-10-10",
+  "topic": "Merkle Trees — Building & Verifying Transaction Inclusion Proofs",
+  "commit_messages": [
+    "Day 10: add demo for Merkle Trees — Building & Verifying Transaction Inclusion Proofs",
+    "Day 10: add concept notes",
+    "Day 10: document formulas and library usage",
+    "Day 10: add practice exercises",
+    "Day 10: add topic metadata"
+  ]
+}
