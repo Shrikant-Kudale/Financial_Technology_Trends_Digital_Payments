@@ -1,0 +1,12 @@
+{
+  "day": 11,
+  "date": "2025-10-11",
+  "topic": "Blockchain Fundamentals — Blocks, Nonces, Proof-of-Work & Proof-of-Stake",
+  "commit_messages": [
+    "Day 11: add demo for Blockchain Fundamentals — Blocks, Nonces, Proof-of-Work & Proof-of-Stake",
+    "Day 11: add concept notes",
+    "Day 11: document formulas and library usage",
+    "Day 11: add practice exercises",
+    "Day 11: add topic metadata"
+  ]
+}
