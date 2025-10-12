@@ -1,0 +1,12 @@
+{
+  "day": 12,
+  "date": "2025-10-12",
+  "topic": "Smart Contracts, Gas Fees & Automated Market Makers (x * y = k)",
+  "commit_messages": [
+    "Day 12: add demo for Smart Contracts, Gas Fees & Automated Market Makers (x * y = k)",
+    "Day 12: add concept notes",
+    "Day 12: document formulas and library usage",
+    "Day 12: add practice exercises",
+    "Day 12: add topic metadata"
+  ]
+}
