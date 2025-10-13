@@ -1,0 +1,12 @@
+{
+  "day": 13,
+  "date": "2025-10-13",
+  "topic": "Central Bank Digital Currencies (CBDC) — Retail vs. Wholesale Architectures",
+  "commit_messages": [
+    "Day 13: add demo for Central Bank Digital Currencies (CBDC) — Retail vs. Wholesale Architectures",
+    "Day 13: add concept notes",
+    "Day 13: document formulas and library usage",
+    "Day 13: add practice exercises",
+    "Day 13: add topic metadata"
+  ]
+}
