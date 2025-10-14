@@ -1,0 +1,12 @@
+{
+  "day": 14,
+  "date": "2025-10-14",
+  "topic": "Cross-Border Remittances, SWIFT gpi & Stablecoin Settlement Rails",
+  "commit_messages": [
+    "Day 14: add demo for Cross-Border Remittances, SWIFT gpi & Stablecoin Settlement Rails",
+    "Day 14: add concept notes",
+    "Day 14: document formulas and library usage",
+    "Day 14: add practice exercises",
+    "Day 14: add topic metadata"
+  ]
+}
