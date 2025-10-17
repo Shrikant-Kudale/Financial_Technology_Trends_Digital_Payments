@@ -1,0 +1,12 @@
+{
+  "day": 17,
+  "date": "2025-10-17",
+  "topic": "Robo-Advisory — Risk Profiling & Automated Portfolio Rebalancing",
+  "commit_messages": [
+    "Day 17: add demo for Robo-Advisory — Risk Profiling & Automated Portfolio Rebalancing",
+    "Day 17: add concept notes",
+    "Day 17: document formulas and library usage",
+    "Day 17: add practice exercises",
+    "Day 17: add topic metadata"
+  ]
+}
