@@ -1,0 +1,12 @@
+{
+  "day": 18,
+  "date": "2025-10-18",
+  "topic": "Algorithmic Trading Basics — Order Books, Bid-Ask Spread & VWAP/TWAP",
+  "commit_messages": [
+    "Day 18: add demo for Algorithmic Trading Basics — Order Books, Bid-Ask Spread & VWAP/TWAP",
+    "Day 18: add concept notes",
+    "Day 18: document formulas and library usage",
+    "Day 18: add practice exercises",
+    "Day 18: add topic metadata"
+  ]
+}
