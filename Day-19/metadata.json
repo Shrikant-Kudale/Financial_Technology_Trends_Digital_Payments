@@ -1,0 +1,12 @@
+{
+  "day": 19,
+  "date": "2025-10-19",
+  "topic": "Moving Average Crossover & Momentum Signal Backtesting Basics",
+  "commit_messages": [
+    "Day 19: add demo for Moving Average Crossover & Momentum Signal Backtesting Basics",
+    "Day 19: add concept notes",
+    "Day 19: document formulas and library usage",
+    "Day 19: add practice exercises",
+    "Day 19: add topic metadata"
+  ]
+}
