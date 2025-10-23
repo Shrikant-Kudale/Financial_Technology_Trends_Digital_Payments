@@ -1,0 +1,12 @@
+{
+  "day": 23,
+  "date": "2025-10-23",
+  "topic": "Digital Identity, e-KYC & Biometric Verification Workflows",
+  "commit_messages": [
+    "Day 23: add demo for Digital Identity, e-KYC & Biometric Verification Workflows",
+    "Day 23: add concept notes",
+    "Day 23: document formulas and library usage",
+    "Day 23: add practice exercises",
+    "Day 23: add topic metadata"
+  ]
+}
