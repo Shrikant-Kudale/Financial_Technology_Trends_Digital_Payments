@@ -1,0 +1,12 @@
+{
+  "day": 24,
+  "date": "2025-10-24",
+  "topic": "Anti-Money Laundering (AML) — Structuring/Smurfing Rule Detection",
+  "commit_messages": [
+    "Day 24: add demo for Anti-Money Laundering (AML) — Structuring/Smurfing Rule Detection",
+    "Day 24: add concept notes",
+    "Day 24: document formulas and library usage",
+    "Day 24: add practice exercises",
+    "Day 24: add topic metadata"
+  ]
+}
