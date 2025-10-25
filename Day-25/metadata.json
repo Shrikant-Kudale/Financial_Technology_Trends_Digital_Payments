@@ -1,0 +1,12 @@
+{
+  "day": 25,
+  "date": "2025-10-25",
+  "topic": "Real-Time Payment Fraud Detection — Velocity Checks & Geo-Anomaly Rules",
+  "commit_messages": [
+    "Day 25: add demo for Real-Time Payment Fraud Detection — Velocity Checks & Geo-Anomaly Rules",
+    "Day 25: add concept notes",
+    "Day 25: document formulas and library usage",
+    "Day 25: add practice exercises",
+    "Day 25: add topic metadata"
+  ]
+}
