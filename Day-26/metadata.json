@@ -1,0 +1,12 @@
+{
+  "day": 26,
+  "date": "2025-10-26",
+  "topic": "API Security in FinTech — HMAC Request Signing & Webhook Verification (hmac)",
+  "commit_messages": [
+    "Day 26: add demo for API Security in FinTech — HMAC Request Signing & Webhook Verification (hmac)",
+    "Day 26: add concept notes",
+    "Day 26: document formulas and library usage",
+    "Day 26: add practice exercises",
+    "Day 26: add topic metadata"
+  ]
+}
