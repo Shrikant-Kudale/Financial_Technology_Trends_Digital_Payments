@@ -1,0 +1,12 @@
+{
+  "day": 27,
+  "date": "2025-10-27",
+  "topic": "Cloud-Native Core Banking & Event-Driven Payment Microservices",
+  "commit_messages": [
+    "Day 27: add demo for Cloud-Native Core Banking & Event-Driven Payment Microservices",
+    "Day 27: add concept notes",
+    "Day 27: document formulas and library usage",
+    "Day 27: add practice exercises",
+    "Day 27: add topic metadata"
+  ]
+}
