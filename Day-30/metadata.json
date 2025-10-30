@@ -1,0 +1,12 @@
+{
+  "day": 30,
+  "date": "2025-10-30",
+  "topic": "FinTech Unit Economics — Take Rate, CAC, LTV & Churn Metrics",
+  "commit_messages": [
+    "Day 30: add demo for FinTech Unit Economics — Take Rate, CAC, LTV & Churn Metrics",
+    "Day 30: add concept notes",
+    "Day 30: document formulas and library usage",
+    "Day 30: add practice exercises",
+    "Day 30: add topic metadata"
+  ]
+}
