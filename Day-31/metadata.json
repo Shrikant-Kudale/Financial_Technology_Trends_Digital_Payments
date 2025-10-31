@@ -1,0 +1,12 @@
+{
+  "day": 31,
+  "date": "2025-10-31",
+  "topic": "Capstone — Mini UPI Payment Gateway with Merkle Ledger & AML Fraud Filter",
+  "commit_messages": [
+    "Day 31: add demo for Capstone — Mini UPI Payment Gateway with Merkle Ledger & AML Fraud Filter",
+    "Day 31: add concept notes",
+    "Day 31: document formulas and library usage",
+    "Day 31: add practice exercises",
+    "Day 31: add topic metadata"
+  ]
+}
