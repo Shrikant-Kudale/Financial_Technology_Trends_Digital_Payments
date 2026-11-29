@@ -3,24 +3,6 @@
 A 31-day undergraduate FinTech curriculum with notes and small Python demos.
 Dates (1 to 31 October 2025) are the curriculum schedule, not a record of when files were written or committed.
 
-## Requirements
-Python 3.8 or later, standard library only. Git for the commit pipeline.
-
-## Usage
-```bash
-cd Day-01
-python fintech_demo.py
-```
-
-## Publishing
-```bash
-python backdate_commit_pipeline.py
-```
-Run it from this folder. Despite its filename, it does **not** backdate: every commit carries the real current time.
-It asks for an empty GitHub repository URL and 1 to 3 commits per day (default 2 to 3), commits each day's files,
-prints a summary and asks before pushing. Local git commands time out after 15 s; the push after 120 s.
-Set up GitHub authentication (credential helper or SSH key) first.
-
 ## Curriculum
 | Folder | Date | Topic |
 |---|---|---|
@@ -55,6 +37,3 @@ Set up GitHub authentication (credential helper or SSH key) first.
 | [Day-29](Day-29/README.md) | 2025-10-29 | Embedded Finance & Banking-as-a-Service (BaaS) Platforms |
 | [Day-30](Day-30/README.md) | 2025-10-30 | FinTech Unit Economics — Take Rate, CAC, LTV & Churn Metrics |
 | [Day-31](Day-31/README.md) | 2025-10-31 | Capstone — Mini UPI Payment Gateway with Merkle Ledger & AML Fraud Filter |
-
-## Note
-The code is educational, uses synthetic data and has not been executed or tested. Verify regulatory limits against current official sources.
